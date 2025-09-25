@@ -19,7 +19,7 @@ public class Bird : MonoBehaviour
 
         upRotation = Quaternion.Euler(0, 0, 35);
         downRotation = Quaternion.Euler(0, 0, -10);
-        Time.timeScale = 0f; // Dừng game lúc bắt đầu
+        
     }
 
     void Update()
@@ -35,7 +35,7 @@ public class Bird : MonoBehaviour
 
             animator.SetTrigger("Flap"); // Gọi animation vỗ cánh
 
-            Time.timeScale = 1f; // Bắt đầu game khi nhấn phím Space
+            
         }
 
         transform.rotation = Quaternion.Lerp(transform.rotation, downRotation, tiltSmooth * Time.deltaTime);
