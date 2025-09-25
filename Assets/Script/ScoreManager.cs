@@ -19,7 +19,7 @@ public class ScoreManager : MonoBehaviour
     {
         score++;
         if (scoreText != null)
-            scoreText.text = "Score: " + score;
-        Debug.Log("Score: " + score);
+            scoreText.text = "" + score;
+        Debug.Log("" + score);
     }
 }

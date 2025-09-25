@@ -7,6 +7,13 @@ public class PipeMovement : MonoBehaviour
 
     void Update()
     {
+         if (transform.position.x <= -4f)
+    {
+        Destroy(gameObject); // Xoá cột khi nó ra khỏi màn hình bên trái
+    }
+
+    // Di chuyển cột sang trái (nếu bạn chưa có phần này)
+    transform.position += Vector3.left * speed * Time.deltaTime;
         transform.position += Vector3.left * speed * Time.deltaTime;
 
         if (transform.position.x < leftLimit)
